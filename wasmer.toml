@@ -1,0 +1,14 @@
+pkg = "fraeckmar/budget-and-expense-alert-system"
+version = "0.1.0"
+description = "Laravel + Inertia app"
+
+[dependencies]
+"php/php" = "^8.3"
+
+[[command]]
+name = "run"
+module = "php/php"
+runner = "https://wasmer.io/wasi/wcgi"
+
+[command.annotations.wasi]
+main-args = ["-S", "0.0.0.0:8080", "-t", "/app/public"]
